@@ -1,0 +1,53 @@
+/* General styles */
+body {
+  font-family: 'Comic Sans MS', cursive;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  transition: background 0.5s;
+}
+
+/* Center content */
+.container {
+  padding-top: 100px;
+}
+
+/* Dropdown styling */
+select {
+  font-size: 16px;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* Mood text box */
+#mood-box {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* Weather classes */
+.sunny {
+  background: #fff4b1;
+  color: #ff9800;
+}
+
+.rainy {
+  background: #a1c4fd;
+  color: #0b3d91;
+}
+
+.cloudy {
+  background: #d3d3d3;
+  color: #333;
+}
+
+.snowy {
+  background: #e0f7fa;
+  color: #00796b;
+}
+
+.stormy {
+  background: #5c6bc0;
+  color: #fff;
+}

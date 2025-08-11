@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>What's the mood?</title>
+  <link rel="stylesheet" href="style.css"> <!-- Connects CSS -->
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ Weather & Mood</h1>
+    
+    <label for="weather">Choose the weather:</label>
+    <select id="weather" onchange="changeMood()">
+      <option value="sunny">Sunny</option>
+      <option value="rainy">Rainy</option>
+      <option value="cloudy">Cloudy</option>
+      <option value="snowy">Snowy</option>
+      <option value="stormy">Stormy</option>
+    </select>
+
+    <div id="mood-box">
+      <p id="mood-text">It's a bright sunny day! 🌞</p>
+    </div>
+  </div>
+
+  <script>
+    function changeMood() {
+      const weather = document.getElementById("weather").value;
+      const moodText = document.getElementById("mood-text");
+      const body = document.body;
+
+      if (weather === "sunny") {
+        moodText.textContent = "It's a bright sunny day! 🌞";
+        body.className = "sunny";
+      } else if (weather === "rainy") {
+        moodText.textContent = "It's rainy and cozy! ☔ Grab a cup of tea!";
+        body.className = "rainy";
+      } else if (weather === "cloudy") {
+        moodText.textContent = "It's calm and cloudy 🌥️ Time to chill.";
+        body.className = "cloudy";
+      } else if (weather === "snowy") {
+        moodText.textContent = "It's snowy and magical! ❄️";
+        body.className = "snowy";
+      } else if (weather === "stormy") {
+        moodText.textContent = "Storm's coming! Stay safe and warm! ⚡";
+        body.className = "stormy";
+      }
+    }
+  </script>
+
+</body>
+</html>
